@@ -1,0 +1,49 @@
+﻿Nama framework,Deskripsi,Fitur,Kelebihan,Kekurangan
+"Selenium","Framework open-source paling populer dan mapan untuk otomasi web browser yang menjadi standar W3C WebDriver.","• Multi-bahasa (Java, Python, C#, JavaScript, Ruby)
+• Multi-browser (Chrome, Firefox, Safari, Edge)
+• Selenium Grid untuk eksekusi terdistribusi/paralel
+• Selenium IDE untuk record & playback","• Komunitas terbesar dan dokumentasi melimpah
+• Standar resmi W3C untuk otomasi browser
+• Fleksibilitas tinggi dan integrasi luas dengan CI/CD serta cloud runners","• Membutuhkan konfigurasi wait manual (rawan flaky tests)
+• Setup awal dan perancangan arsitektur framework cukup kompleks
+• Tidak mendukung otomasi mobile native secara langsung (membutuhkan Appium)"
+"Playwright","Framework otomasi modern open-source buatan Microsoft untuk pengujian End-to-End (E2E) aplikasi web modern dengan kecepatan dan stabilitas tinggi.","• Auto-waiting bawaan sebelum interaksi dijalankan
+• Multi-bahasa (TypeScript, JavaScript, Python, Java, C#)
+• Dukungan browser Chromium, Firefox, WebKit, dan emulasi mobile
+• Tooling lengkap: Trace Viewer, Codegen, UI Mode, Network Mocking","• Eksekusi sangat cepat, andal, dan minim flakiness
+• Isolasi tes cepat via browser context terpisah tanpa overhead
+• Fitur debugging mutakhir (Trace Viewer, video, snapshot DOM)","• Komunitas relatif lebih muda dibanding Selenium
+• Belum mendukung aplikasi mobile native (hanya emulasi mobile web)
+• Tidak mendukung browser legacy (seperti IE11)"
+"Cypress","Framework testing front-end berbasis JavaScript/TypeScript yang berjalan langsung di dalam browser yang sama dengan aplikasi yang diuji (in-browser execution).","• Arsitektur in-browser (bukan berbasis WebDriver)
+• Time travel dan live reload saat pembuatan script
+• Automatic waiting untuk DOM, request HTTP, dan animasi
+• Built-in network spying/stubbing dan auto-screenshot/video","• Sangat mudah dipelajari dan ramah bagi developer/QA front-end
+• Pengalaman debugging sangat interaktif dan intuitif
+• Sangat stabil dan cepat untuk Single Page Applications (SPA)","• Hanya mendukung JavaScript dan TypeScript
+• Terbatas hanya untuk aplikasi web (tidak mendukung mobile native)
+• Memiliki batasan dalam pengujian multi-tab dan cross-origin multi-domain"
+"Appium","Framework open-source standar industri untuk otomasi antarmuka aplikasi mobile (Android dan iOS) baik native, hybrid, maupun mobile web.","• Berbasis protokol W3C WebDriver
+• Multi-platform (Android via UiAutomator2, iOS via XCUITest)
+• Mendukung banyak bahasa (Java, Python, JS, C#, Ruby)
+• Appium Inspector untuk inspeksi elemen visual mobile","• Konsep 'Write Once, Run Anywhere' tanpa perlu modifikasi kode sumber aplikasi
+• Standar de-facto otomasi mobile dengan integrasi cloud device farm luas
+• Fleksibel digunakan bersama testing framework apa pun","• Setup environment awal rumit (Android SDK, Xcode, Node.js)
+• Kecepatan eksekusi relatif lebih lambat dibanding native runner (Espresso/XCUITest)
+• Sering mengalami flakiness karena ketergantungan koneksi ADB/WebDriverAgent"
+"Robot Framework","Framework otomasi open-source berbasis Python dengan pendekatan Keyword-Driven Testing dan Acceptance Test-Driven Development (ATDD) dengan sintaks yang mudah dibaca.","• Sintaks berbasis keyword yang ramah non-programmer
+• Ekosistem library luas (SeleniumLibrary, Browser/Playwright, AppiumLibrary, Requests)
+• Built-in HTML report dan execution logs yang sangat rapi dan detail
+• Mendukung data-driven testing dan tagging","• Sangat mudah dipelajari oleh QA manual tanpa keahlian coding mendalam
+• Multi-tier: mampu menguji Web, Mobile, API, dan Database dalam satu framework
+• Laporan hasil pengujian bawaan sangat lengkap tanpa plugin tambahan","• Kurang fleksibel untuk implementasi logika pemrograman yang sangat kompleks
+• Debugging custom code keyword lebih sulit dibanding framework murni
+• Performa eksekusi sedikit lebih lambat untuk test suite berskala sangat masif"
+"Katalon Studio","Platform otomasi pengujian all-in-one low-code yang dibangun di atas mesin Selenium dan Appium untuk pengujian Web, Mobile, API, dan Desktop.","• Dual-scripting interface (Manual/No-code Mode dan Script Mode Groovy/Java)
+• Built-in Object Repository untuk manajemen locator elemen
+• Integrasi bawaan CI/CD, Git, Jira, dan analitik Katalon TestOps
+• Fitur Smart Wait bawaan untuk mengurangi flakiness","• Setup instan (out-of-the-box), siap pakai tanpa perlu konfigurasi framework dari nol
+• Cocok untuk tim dengan tingkat keahlian teknis yang beragam
+• Manajemen locator terpusat dan pelaporan analitik yang kuat","• Lisensi Enterprise berbayar cukup mahal; versi gratis terbatas
+• Bersifat proprietary/closed-source (bergantung pada vendor)
+• Aplikasi desktop tergolong berat dan mengonsumsi resource memori (RAM) tinggi"

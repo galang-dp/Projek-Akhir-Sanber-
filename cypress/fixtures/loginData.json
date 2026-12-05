@@ -1,0 +1,7 @@
+{
+  "usernameValid": "Admin",
+  "passwordValid": "admin123",
+  "passwordSalah": "wrongpass",
+  "passwordKapital": "ADMIN123",
+  "usernameTidakTerdaftar": "UserBaru"
+}

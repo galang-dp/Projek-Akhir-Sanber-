@@ -1,0 +1,8 @@
+{
+  "namaValid": "Peter",
+  "jobTitleValid": "QA Engineer",
+  "locationValid": "New York Sales Office",
+  "namaTidakTerdaftar": "NamaTidakAda123",
+  "jobTitleKosong": "Chief Executive Officer",
+  "locationKosong": "Canadian Regional HQ"
+}
